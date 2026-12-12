@@ -25,6 +25,8 @@
     "test": "npm run build && node --test test/*.test.mjs",
     "bench": "npm run build && node tools/bench.mjs",
     "example": "npm run build && node tools/examples.mjs",
+    "hero:build": "npm run build && node tools/hero.mjs",
+    "hero:test": "node tools/hero-test.mjs",
     "playground": "node tools/server.mjs",
     "test:browser": "npm run build && node tools/browser-test.mjs"
   },

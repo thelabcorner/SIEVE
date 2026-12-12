@@ -1,10 +1,8 @@
 <p align="center"><img src="assets/sieve-hero.svg" alt="SIEVE — spatial and temporal quantization" width="100%"/></p>
 
-# SIEVE
+<p align="center"><strong>A compiler for dithered vector motion.</strong><br/>Native SVG. No playback runtime.</p>
 
-A compiler for dithered vector motion. Sample a continuous field, quantize it into discrete marks, and compile the result into a standalone animated SVG.
-
-SIEVE is a sister project to [PHASOR](https://github.com/thelabcorner/Phasor). PHASOR preserves supported motion semantics; SIEVE encodes sampled spatial and temporal states. Exported images contain native paths, patterns and declarative SVG animation, not embedded bitmaps or playback JavaScript.
+SIEVE is a sister project to [PHASOR](https://github.com/thelabcorner/Phasor). The header is compiled by SIEVE itself: a tilted torus, a fixed blue-noise lattice, and rotating illumination. Rebuild it with `npm run hero:build`.
 
 ## Quick start
 

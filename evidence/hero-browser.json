@@ -1,0 +1,37 @@
+{
+  "browser": "158.0.8127.89",
+  "bytes": 435875,
+  "frames": [
+    {
+      "t": 0.02,
+      "hash": "614905bc0435b95df6efe9376291681f89f49877a32f696dc7a530ec4ff28680",
+      "left": 16491,
+      "right": 25056
+    },
+    {
+      "t": 1.4,
+      "hash": "9db0f67964220e2c5ab470f62628916bcb27cffb0c2aeaed99a0e6711827183e",
+      "left": 16491,
+      "right": 19232
+    },
+    {
+      "t": 2.8,
+      "hash": "58bc52aa29b33e9a088bbf594827fc574ca66d9aa165ee93bae94ecebc1f660e",
+      "left": 16491,
+      "right": 21248
+    },
+    {
+      "t": 4.2,
+      "hash": "4951a94dae74059193844fa8f94d1935e8ae0715d49839b73364fef49dde8684",
+      "left": 16491,
+      "right": 28208
+    },
+    {
+      "t": 5.62,
+      "hash": "614905bc0435b95df6efe9376291681f89f49877a32f696dc7a530ec4ff28680",
+      "left": 16491,
+      "right": 25056
+    }
+  ],
+  "standaloneImagePlayback": true
+}
