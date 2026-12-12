@@ -1,0 +1,44 @@
+{
+  "browser": "158.0.8127.89",
+  "probes": 55,
+  "cases": [
+    {
+      "strategy": "cohorts",
+      "loop": true,
+      "bytes": 11394
+    },
+    {
+      "strategy": "cohorts",
+      "loop": false,
+      "bytes": 13181
+    },
+    {
+      "strategy": "frames",
+      "loop": true,
+      "bytes": 10319
+    },
+    {
+      "strategy": "frames",
+      "loop": false,
+      "bytes": 52088
+    },
+    {
+      "strategy": "auto",
+      "loop": true,
+      "bytes": 10319
+    },
+    {
+      "strategy": "auto",
+      "loop": false,
+      "bytes": 13181
+    }
+  ],
+  "failures": [],
+  "adapter": {
+    "inside": 1,
+    "outside": 0,
+    "refused": 4
+  },
+  "standaloneImagePlayback": true,
+  "playgroundSmoke": true
+}

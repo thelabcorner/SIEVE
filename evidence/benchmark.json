@@ -1,0 +1,92 @@
+{
+  "node": "v24.21.0",
+  "platform": "win32",
+  "arch": "x64",
+  "blueNoise32Ms": 4.88,
+  "cases": [
+    {
+      "name": "small",
+      "ms": 18.43,
+      "gzipBytes": 3795,
+      "strategy": "cohorts",
+      "width": 320,
+      "height": 200,
+      "columns": 64,
+      "rows": 40,
+      "cells": 2560,
+      "intervals": 24,
+      "sampleCount": 64000,
+      "durationMs": 2000,
+      "fps": 12,
+      "bytes": 76796,
+      "staticCells": 2155,
+      "dynamicCells": 405,
+      "changedCells": 810,
+      "loopSeamCells": 0,
+      "cohorts": 286,
+      "candidateBytes": {
+        "frames": 115962,
+        "cohorts": 76796
+      },
+      "skippedCandidates": [],
+      "frameError": "zero at sampled grid states",
+      "continuousError": "not certified"
+    },
+    {
+      "name": "editorial",
+      "ms": 75.93,
+      "gzipBytes": 9952,
+      "strategy": "cohorts",
+      "width": 640,
+      "height": 360,
+      "columns": 160,
+      "rows": 90,
+      "cells": 14400,
+      "intervals": 36,
+      "sampleCount": 532800,
+      "durationMs": 2000,
+      "fps": 18,
+      "bytes": 119588,
+      "staticCells": 12438,
+      "dynamicCells": 1962,
+      "changedCells": 7848,
+      "loopSeamCells": 0,
+      "cohorts": 282,
+      "candidateBytes": {
+        "frames": 891863,
+        "cohorts": 119588
+      },
+      "skippedCandidates": [],
+      "frameError": "zero at sampled grid states",
+      "continuousError": "not certified"
+    },
+    {
+      "name": "grid-256",
+      "ms": 575.41,
+      "gzipBytes": 157126,
+      "strategy": "cohorts",
+      "width": 512,
+      "height": 512,
+      "columns": 256,
+      "rows": 256,
+      "cells": 65536,
+      "intervals": 48,
+      "sampleCount": 3211264,
+      "durationMs": 2000,
+      "fps": 24,
+      "bytes": 2547477,
+      "staticCells": 38790,
+      "dynamicCells": 26746,
+      "changedCells": 94634,
+      "loopSeamCells": 0,
+      "cohorts": 7267,
+      "candidateBytes": {
+        "frames": 13360538,
+        "cohorts": 2547477
+      },
+      "skippedCandidates": [],
+      "frameError": "zero at sampled grid states",
+      "continuousError": "not certified"
+    }
+  ]
+}
