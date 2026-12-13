@@ -4,6 +4,20 @@
 
 SIEVE is a sister project to [PHASOR](https://github.com/thelabcorner/Phasor). The header is compiled by SIEVE itself: a tilted torus, a fixed blue-noise lattice, and rotating illumination. Rebuild it with `npm run hero:build`.
 
+## Studies
+
+<p align="center">
+  <a href="examples/studies/01-crystal.svg"><img src="examples/studies/01-crystal.svg" width="32%" alt="Crystal"/></a>
+  <a href="examples/studies/02-trefoil.svg"><img src="examples/studies/02-trefoil.svg" width="32%" alt="Trefoil"/></a>
+  <a href="examples/studies/03-gyroid.svg"><img src="examples/studies/03-gyroid.svg" width="32%" alt="Gyroid"/></a>
+</p>
+<p align="center">
+  <a href="examples/studies/04-contours.svg"><img src="examples/studies/04-contours.svg" width="48%" alt="Contours"/></a>
+  <a href="examples/studies/05-caustic.svg"><img src="examples/studies/05-caustic.svg" width="48%" alt="Interference"/></a>
+</p>
+
+<p align="center"><sub>CRYSTAL · TREFOIL · GYROID · CONTOURS · INTERFERENCE</sub></p>
+
 ## Quick start
 
 ```sh
