@@ -2,7 +2,13 @@
 
 <p align="center"><strong>A compiler for dithered vector motion.</strong><br/>Native SVG. No playback runtime.</p>
 
-SIEVE is a sister project to [PHASOR](https://github.com/thelabcorner/Phasor). The header is compiled by SIEVE itself: a tilted torus, a fixed blue-noise lattice, and rotating illumination. Rebuild it with `npm run hero:build`.
+The header is compiled by SIEVE itself: a tilted torus, a fixed blue-noise lattice, and rotating illumination. Rebuild it with `npm run hero:build`.
+
+## Relationship to PHASOR
+
+[PHASOR](https://github.com/thelabcorner/Phasor) compiles supported Web Animations API keyframes into native SVG animation. SIEVE applies the same compilation philosophy to spatial quantization: it samples continuous fields, dithers them into discrete marks, and encodes their evolution over time.
+
+Both produce standalone SVG without a playback runtime and report the limits of their compilation fidelity. SIEVE is an independent sister project, not a PHASOR extension or dependency. Its sampled-field compiler and temporal grouping implementation are separate.
 
 ## Quick start
 
